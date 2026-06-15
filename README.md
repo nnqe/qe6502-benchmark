@@ -1,5 +1,7 @@
 # qe6502-benchmark CPU Core Evaluation Report
 
+> **AI-generated report:** This README and the full report were generated automatically by ChatGPT Pro from the repository data, test outputs, logs, and benchmark results available in this snapshot, without manual author edits.
+
 This report summarizes the CPU-core benchmark data present in this repository snapshot. It is intended to be read from the project root on GitHub and to give a practical overview of what the provided test outputs, detail logs, methodology notes, and benchmark integration code show about each integrated 6502-family core.
 
 The report is divided into two parts:
