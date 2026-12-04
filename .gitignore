@@ -48,3 +48,8 @@ build*/
 
 # QTCreator
 .qtcreator/
+
+# Generated GitHub Pages website and local Python environment
+_site/
+.venv/
+__pycache__/

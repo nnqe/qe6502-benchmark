@@ -1,4 +1,20 @@
-# qe6502-benchmark CPU Core Evaluation Report
+# 6502 / 65C02 Emulator Benchmark — qe6502-benchmark
+
+
+Comparative tests of 6502 and 65C02 CPU emulation cores: instruction correctness,
+cycle counts, bus traces, performance, and IRQ/NMI interrupt timing.
+
+## Results and documentation
+
+- **[Benchmark website](https://nnqe.github.io/qe6502-benchmark/)** — published when GitHub Pages is enabled.
+- Website: [NMOS 6502 results](https://nnqe.github.io/qe6502-benchmark/nmos.html), [65C02 results](https://nnqe.github.io/qe6502-benchmark/cmos.html), [interrupt results](https://nnqe.github.io/qe6502-benchmark/interrupts.html).
+- **[Test methodology](qe6502-benchmark_test_methodology.md)** — validation levels, counting rules, and integration caveats.
+- Raw results: [NMOS summary](results/nmos_results/tests_6502_output.txt), [65C02 summary](results/cmos_results/tests_65c02_output.txt), [NMOS detail logs](results/nmos_results/), [65C02 detail logs](results/cmos_results/).
+- Interrupt evidence: [basic logs](results/interrupts_results/basic/), [precision logs](results/interrupts_results/precision/), [adapter notes](results/interrupts_results/INTERRUPT_ADAPTER_NOTES.md).
+- [Build and publish the website](site/PUBLISHING.md).
+
+The evaluation report below describes the checked-in result snapshot; publishing the
+website does not rerun the benchmarks or certify newer upstream core versions.
 
 > **AI-generated report:** This README and the full report were generated automatically by ChatGPT Pro from the repository data, test outputs, logs, and benchmark results available in this snapshot, without manual author edits.
 
@@ -16,12 +32,12 @@ The report is based on the repository contents in this snapshot, especially:
 
 | Source | Used for |
 | --- | --- |
-| `results/nmos_results/tests_6502_output.txt` | Printed NMOS/NES smoke, Klaus, and SingleStep summary output. |
-| `results/cmos_results/tests_65c02_output.txt` | Printed 65C02 smoke, Klaus, and SingleStep summary output. |
-| `results/nmos_results/*.tsv` | Per-opcode NMOS SingleStep detail logs. |
-| `results/cmos_results/*.tsv` | Per-opcode 65C02 SingleStep detail logs. |
-| `qe6502-benchmark_test_methodology.md` | Methodology and interpretation rules for smoke, Klaus, and SingleStep results. |
-| `toolbox/*` and top-level aggregate runners | Current benchmark integration shape, supported runners, and adoption/integration implications. |
+| [results/nmos_results/tests_6502_output.txt](results/nmos_results/tests_6502_output.txt) | Printed NMOS/NES smoke, Klaus, and SingleStep summary output. |
+| [results/cmos_results/tests_65c02_output.txt](results/cmos_results/tests_65c02_output.txt) | Printed 65C02 smoke, Klaus, and SingleStep summary output. |
+| [NMOS per-opcode TSV logs](results/nmos_results/) | Per-opcode NMOS SingleStep detail logs. |
+| [65C02 per-opcode TSV logs](results/cmos_results/) | Per-opcode 65C02 SingleStep detail logs. |
+| [Test methodology](qe6502-benchmark_test_methodology.md) | Methodology and interpretation rules for smoke, Klaus, and SingleStep results. |
+| [Core adapters and shared harness](toolbox/) and top-level aggregate runners | Current benchmark integration shape, supported runners, and adoption/integration implications. |
 
 All performance numbers below are from the printed result files. They should be read as measurements for this exact build/run environment, not as universal hardware-independent speeds. Integration notes are based on the wrappers and vendored core APIs visible in this repository snapshot.
 
